@@ -83,9 +83,7 @@ https://github.com/meklitm7
 ✨ Completed ALX Backend Development Program  
 ✨ Completed Cisco Certified Network Associate (CCNA) Training Program through Cisco Networking Academy at Addis Ababa Science and Technology University  
 ✨ Completed Backend Web Development Internship at Prodigy InfoTech  
-✨ Built advanced REST APIs using Django REST Framework  
-✨ Implemented authentication, authorization, testing, and deployment practices  
-✨ Continuously improving backend engineering, networking, and cybersecurity skills  
+✨ Completed Geez Tech Security Testers V2 (GTSTV2) Training Program at Geez Tech
 
 ---
 
